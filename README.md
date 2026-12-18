@@ -6,3 +6,4 @@ Bu depo, C++ programlama dilini öğrenirken aldığım notları ve yaptığım 
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 18.12.2026 | C++ if-else Karar Yapısı | [cpp/if-else.md](cpp/if-else.md) |
